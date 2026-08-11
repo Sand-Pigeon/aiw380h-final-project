@@ -1,0 +1,37 @@
+{
+  "overall": {
+    "baseline": 0.6150524367674275,
+    "rag": 0.621221468229488
+  },
+  "by_competency": {
+    "professional practice and ethics": {
+      "baseline": 0.5527272727272727,
+      "rag": 0.6036363636363636
+    },
+    "treatment planning": {
+      "baseline": 0.6141732283464567,
+      "rag": 0.6062992125984252
+    },
+    "counseling skills and interventions": {
+      "baseline": 0.6466666666666666,
+      "rag": 0.645
+    },
+    "intake, assessment, and diagnosis": {
+      "baseline": 0.6137339055793991,
+      "rag": 0.6137339055793991
+    },
+    "core counseling attributes": {
+      "baseline": 0.6086956521739131,
+      "rag": 0.5652173913043478
+    },
+    "NaN": {
+      "baseline": 0.5,
+      "rag": 0.5
+    },
+    "counseling": {
+      "baseline": 0.0,
+      "rag": 0.0
+    }
+  },
+  "n_questions": 1621
+}
